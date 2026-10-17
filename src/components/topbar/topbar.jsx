@@ -12,7 +12,7 @@ function Topbar() {
       <div className="admin-chip">
         <span className="admin-avatar">A</span>
         <Link to="/login">
-          <Button color="primary">Log in</Button>
+          <Button className="text-sm bg-[#91a69c] rounded p-2 ">Log in</Button>
         </Link>{" "}
         <div>
           <strong>Admin</strong>
