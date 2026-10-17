@@ -11,17 +11,16 @@ export const getProduct = async (id) => {
   const response = await axios.get(`${PRODUCTS_URL}/${id}`);
   return response.data;
 };
-
 export const createProduct = async (productData) => {
   const token = localStorage.getItem("token");
-  const response = await axios.post(PRODUCTS_URL, productData, {
+  const response = await axios.post("https://test-backend.abdulrahman-hares.com/api/products", productData, {
     headers: {
       Authorization: `Bearer ${token}`,
     },
   });
+
   return response.data;
 };
-
 export const updateProduct = async ({ id, productData }) => {
   const token = localStorage.getItem("token");
   const response = await axios.patch(`${PRODUCTS_URL}/${id}`, productData, {

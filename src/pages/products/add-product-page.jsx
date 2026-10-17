@@ -6,7 +6,9 @@ import useCreateProduct from "@/hook/products/use-create-product";
 
 function AddProductPage() {
   const { mutate, isPending } = useCreateProduct();
-
+  const handleSubmit = (formData) => {
+    mutate(formData);
+  };
   return (
     <section>
       <PageHeader
@@ -20,7 +22,7 @@ function AddProductPage() {
         }
       />
 
-      <ProductForm title="Create Product" submitText="Add Product" />
+      <ProductForm title="Create Product" submitText="Add Product" onSubmit={handleSubmit} isLoading={isPending} />
     </section>
   );
 }
