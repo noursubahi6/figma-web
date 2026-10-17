@@ -87,7 +87,7 @@ export default function LoginPage() {
           <button
             type="submit"
             disabled={isPending}
-            className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg shadow transition duration-200 text-sm disabled:opacity-50"
+            className="w-full py-2.5 bg-[#91a69c] hover:bg-[#91a69c] text-white font-medium rounded-lg shadow transition duration-200 text-sm disabled:opacity-50"
           >
             {isPending ? "Signing in..." : "Sign In"}
           </button>
